@@ -44,7 +44,7 @@ export default function DatenschutzPage() {
                   <p>PARLA GRUPPE</p>
                   <p>Inhaber: Morteza Hassanpour</p>
                   <p>Am Rath 16, 41540 Dormagen</p>
-                  <p>parla-gruppe@outlook.de</p>
+                  <p>info@parla-gruppe.de</p>
                 </div>
               </section>
 

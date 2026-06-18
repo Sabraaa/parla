@@ -185,7 +185,7 @@ export default function ServiceRequestPage({
                   </p>
                   <p>
                     <strong className="text-[#052B48]">E-Mail:</strong>{" "}
-                    parla-gruppe@outlook.de
+                    info@parla-gruppe.de
                   </p>
                 </div>
               </div>

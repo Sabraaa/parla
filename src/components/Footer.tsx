@@ -51,7 +51,7 @@ export default function Footer() {
             <h3 className="mb-3 text-sm font-black text-[#052B48]">Kontakt</h3>
             <ul className="space-y-2.5 text-sm text-[#052B48]/70">
               <li>0176 57855797</li>
-              <li>parla-gruppe@outlook.de</li>
+              <li>info@parla-gruppe.de</li>
               <li>Dormagen, Köln & Umgebung</li>
             </ul>
           </div>

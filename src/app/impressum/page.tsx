@@ -25,7 +25,7 @@ const items = [
   },
   {
     title: "Kontakt",
-    lines: ["Mobil: 0176 57855797", "E-Mail: parla-gruppe@outlook.de"],
+    lines: ["Mobil: 0176 57855797", "E-Mail: info@parla-gruppe.de"],
   },
   {
     title: "Verantwortlich für den Inhalt",

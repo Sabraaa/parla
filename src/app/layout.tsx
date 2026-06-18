@@ -55,7 +55,7 @@ const localBusinessJsonLd = {
   name: "PARLA GRUPPE",
   url: "https://parla-gruppe.de",
   telephone: "+4917657855797",
-  email: "parla-gruppe@outlook.de",
+  email: "info@parla-gruppe.de",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Am Rath 16",

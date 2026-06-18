@@ -43,7 +43,7 @@ export default function KontaktPage() {
                 </p>
                 <p>
                   <strong className="text-[#052B48]">E-Mail:</strong>{" "}
-                  parla-gruppe@outlook.de
+                  info@parla-gruppe.de
                 </p>
                 <p>
                   <strong className="text-[#052B48]">Adresse:</strong> Am Rath
