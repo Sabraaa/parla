@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import { BOOKING_URL } from "@/lib/booking";
 
 const links = [
   { label: "Leistungen", href: "/leistungen" },
@@ -43,10 +44,12 @@ export default function Navbar() {
           ))}
 
           <Link
-            href="/kontakt"
+            href={BOOKING_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-full bg-[#087EA4] px-5 py-2.5 text-sm font-bold text-white shadow-[0_10px_25px_rgba(8,126,164,0.2)] transition hover:bg-[#066B8C]"
           >
-            Angebot anfordern
+            Besichtigungstermin buchen
           </Link>
         </nav>
 
@@ -75,11 +78,13 @@ export default function Navbar() {
             ))}
 
             <Link
-              href="/kontakt"
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setOpen(false)}
               className="mt-1 rounded-xl bg-[#087EA4] px-5 py-3 text-center text-white shadow-[0_10px_25px_rgba(8,126,164,0.18)]"
             >
-              Angebot anfordern
+              Besichtigungstermin buchen
             </Link>
           </div>
         </nav>

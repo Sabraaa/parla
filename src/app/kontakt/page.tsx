@@ -2,6 +2,8 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
+import BookingCTA from "@/components/BookingCTA";
+import ServiceAreas from "@/components/ServiceAreas";
 
 export const metadata: Metadata = {
   title: {
@@ -28,7 +30,7 @@ export default function KontaktPage() {
               </p>
 
               <h1 className="mt-3 text-[29px] font-black leading-[1.12] tracking-tight text-[#052B48] sm:text-5xl">
-                Angebot anfragen
+                Kontakt aufnehmen
               </h1>
 
               <p className="mt-4 text-sm leading-7 text-[#052B48]/70 sm:text-base sm:leading-8">
@@ -50,12 +52,16 @@ export default function KontaktPage() {
                   16, 41540 Dormagen
                 </p>
               </div>
+
+              <BookingCTA fullWidth className="mt-6" />
             </div>
 
             <ContactForm />
           </div>
         </div>
       </section>
+
+      <ServiceAreas className="pt-0" />
 
       <Footer />
     </main>

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import BookingCTA from "@/components/BookingCTA";
 import Link from "next/link";
 
 type ServicePageProps = {
@@ -82,6 +83,8 @@ export default function ServicePage({
             <p className="mt-5 max-w-3xl leading-8 text-[#506878]">
               {description}
             </p>
+
+            <BookingCTA className="mt-6" />
           </div>
 
           <div className="mt-6 rounded-3xl bg-white p-6 shadow-sm sm:p-8">
@@ -110,7 +113,7 @@ export default function ServicePage({
                 </p>
 
                 <h2 className="mt-3 text-2xl font-black sm:text-3xl">
-                  Angebot für {title} anfordern
+                  Besichtigungstermin für {title} buchen
                 </h2>
 
                 <p className="mt-3 text-sm leading-6 text-[#506878]">

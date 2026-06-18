@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BookingCTA from "@/components/BookingCTA";
 import HeroSlider from "./HeroSlider";
 
 export default function Hero() {
@@ -21,13 +22,8 @@ export default function Hero() {
               Umzugsservice.
             </p>
 
-            <div className="mt-6 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:justify-center lg:justify-start">
-              <Link
-                href="/kontakt"
-                className="rounded-full bg-[#087EA4] px-5 py-3.5 text-center text-sm font-bold text-white shadow-[0_12px_30px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C]"
-              >
-                Kostenloses Angebot anfordern
-              </Link>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
+              <BookingCTA />
 
               <Link
                 href="/leistungen"

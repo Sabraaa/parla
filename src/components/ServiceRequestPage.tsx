@@ -3,6 +3,8 @@
 import { useState } from "react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import BookingCTA from "@/components/BookingCTA";
+import ServiceAreas from "@/components/ServiceAreas";
 
 type Feature = {
   title: string;
@@ -99,6 +101,10 @@ export default function ServiceRequestPage({
               <p className="mt-4 text-[15px] leading-7 text-[#052B48]/70 sm:text-base sm:leading-8">
                 {description}
               </p>
+
+              <div className="mt-6">
+                <BookingCTA />
+              </div>
             </div>
 
             <div className="mt-7 grid gap-3 sm:grid-cols-3">
@@ -135,8 +141,8 @@ export default function ServiceRequestPage({
               </div>
 
               <p className="max-w-md text-sm leading-7 text-[#052B48]/65">
-                Wählen Sie die passende Leistung aus und fragen Sie direkt ein
-                unverbindliches Angebot an.
+                Wählen Sie die passende Leistung aus und buchen Sie direkt
+                einen Besichtigungstermin.
               </p>
             </div>
 
@@ -170,13 +176,15 @@ export default function ServiceRequestPage({
                 </p>
 
                 <h2 className="mt-2 text-2xl font-black leading-tight text-[#052B48] sm:text-3xl">
-                  Angebot für {serviceName} anfordern
+                  Besichtigungstermin für {serviceName} buchen
                 </h2>
 
                 <p className="mt-4 text-sm leading-7 text-[#052B48]/65">
                   Beschreiben Sie kurz Ihr Anliegen. Die PARLA GRUPPE meldet
                   sich schnellstmöglich bei Ihnen zurück.
                 </p>
+
+                <BookingCTA fullWidth className="mt-5" />
 
                 <div className="mt-5 rounded-2xl border border-[#D6EEF4] bg-[#F5FBFD] p-4 text-sm leading-7 text-[#052B48]/70">
                   <p>
@@ -283,6 +291,8 @@ export default function ServiceRequestPage({
           </section>
         </div>
       </section>
+
+      <ServiceAreas className="pt-0" />
 
       <Footer />
     </main>
