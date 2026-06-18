@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   },
   description:
     "Alle Leistungen der PARLA GRUPPE: Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Dormagen, Köln, Düsseldorf und Umgebung.",
+  alternates: {
+    canonical: "/leistungen",
+  },
 };
 
 const services = [

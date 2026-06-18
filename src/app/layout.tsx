@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://parla-gruppe.de"),
+
   title: {
     default: "PARLA GRUPPE",
     template: "%s | PARLA GRUPPE",
@@ -10,16 +12,18 @@ export const metadata: Metadata = {
   description:
     "Professionelle Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Dormagen, Köln, Düsseldorf und Umgebung.",
 
+  alternates: {
+    canonical: "/",
+  },
+
   icons: {
     icon: "/logo-navbar.png",
     shortcut: "/logo-navbar.png",
     apple: "/logo-navbar.png",
   },
 
-  metadataBase: new URL("https://parla-gruppe.de"),
-
   openGraph: {
-    title: "PARLA GRUPPE | Gebäudeservice in Dormagen, Köln & Umgebung",
+    title: "PARLA GRUPPE",
     description:
       "Professionelle Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Dormagen, Köln, Düsseldorf und Umgebung.",
     url: "https://parla-gruppe.de",
@@ -28,20 +32,20 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/logo-full.png",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "PARLA GRUPPE Gebäudeservice",
+        alt: "PARLA GRUPPE",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "PARLA GRUPPE | Gebäudeservice in Dormagen, Köln & Umgebung",
+    title: "PARLA GRUPPE",
     description:
       "Professionelle Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Dormagen, Köln, Düsseldorf und Umgebung.",
-    images: ["/logo-full.png"],
+    images: ["/og-image.jpg"],
   },
 };
 

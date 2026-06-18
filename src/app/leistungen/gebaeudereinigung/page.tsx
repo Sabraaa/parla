@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   },
   description:
     "Professionelle Gebäudereinigung für Wohn- und Gewerbeimmobilien in Dormagen, Köln, Düsseldorf und Umgebung.",
+  alternates: {
+    canonical: "/leistungen/gebaeudereinigung",
+  },
 };
 
 export default function GebaeudereinigungPage() {

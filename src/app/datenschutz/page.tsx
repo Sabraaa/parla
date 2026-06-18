@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   },
   description:
     "Datenschutzerklärung der PARLA GRUPPE mit Informationen zur Verarbeitung personenbezogener Daten.",
+  alternates: {
+    canonical: "/datenschutz",
+  },
 };
 
 export default function DatenschutzPage() {

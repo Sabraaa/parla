@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   },
   description:
     "Kontaktieren Sie PARLA GRUPPE für ein Angebot zu Gebäudereinigung, Hausmeisterservice, Entrümpelung oder Umzugsservice.",
+  alternates: {
+    canonical: "/kontakt",
+  },
 };
 
 export default function KontaktPage() {

@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   },
   description:
     "Professionelle Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Dormagen, Köln, Düsseldorf und Umgebung.",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function Home() {

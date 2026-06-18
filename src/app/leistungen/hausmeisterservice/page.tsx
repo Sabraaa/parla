@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   },
   description:
     "Zuverlässiger Hausmeisterservice und Objektbetreuung für Immobilien in Dormagen, Köln, Düsseldorf und Umgebung.",
+  alternates: {
+    canonical: "/leistungen/hausmeisterservice",
+  },
 };
 
 export default function HausmeisterservicePage() {

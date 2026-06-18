@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   },
   description:
     "Schnelle und diskrete Entrümpelung von Wohnungen, Häusern, Kellern und Gewerbeflächen in Dormagen, Köln und Umgebung.",
+  alternates: {
+    canonical: "/leistungen/entruempelung",
+  },
 };
 
 export default function EntruempelungPage() {

@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   },
   description:
     "Sorgfältiger Umzugsservice und Transportservice für private und gewerbliche Umzüge in Dormagen, Köln, Düsseldorf und Umgebung.",
+  alternates: {
+    canonical: "/leistungen/umzugsservice",
+  },
 };
 
 export default function UmzugsservicePage() {

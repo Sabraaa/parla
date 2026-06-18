@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   },
   description:
     "Impressum und rechtliche Angaben der PARLA GRUPPE Gebäudeservice.",
+  alternates: {
+    canonical: "/impressum",
+  },
 };
 
 const items = [
