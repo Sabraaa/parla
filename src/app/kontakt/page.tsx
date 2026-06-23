@@ -2,7 +2,7 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
-import BookingCTA from "@/components/BookingCTA";
+import BookingSection from "@/components/BookingSection";
 import ServiceAreas from "@/components/ServiceAreas";
 
 export const metadata: Metadata = {
@@ -24,7 +24,8 @@ export default function KontaktPage() {
       <section className="px-4 pt-24 pb-12 sm:px-6 sm:pt-32 sm:pb-16">
         <div className="mx-auto max-w-6xl">
           <div className="grid gap-5 lg:grid-cols-[0.9fr_1.1fr] lg:gap-8">
-            <div className="rounded-[28px] border border-[#D6EEF4] bg-white p-5 shadow-[0_16px_40px_rgba(5,43,72,0.06)] sm:p-8">
+            <div className="space-y-5">
+              <div className="rounded-[28px] border border-[#D6EEF4] bg-white p-5 shadow-[0_16px_40px_rgba(5,43,72,0.06)] sm:p-8">
               <p className="text-[10px] font-black uppercase tracking-[0.22em] text-[#087EA4]">
                 Kontakt
               </p>
@@ -52,8 +53,9 @@ export default function KontaktPage() {
                   16, 41540 Dormagen
                 </p>
               </div>
+              </div>
 
-              <BookingCTA fullWidth className="mt-6" />
+              <BookingSection />
             </div>
 
             <ContactForm />

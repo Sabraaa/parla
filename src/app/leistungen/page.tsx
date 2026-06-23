@@ -36,8 +36,9 @@ const services = [
   {
     title: "Umzugsservice",
     description:
-      "Sorgfältig geplanter Umzugs- und Transportservice für private und gewerbliche Kunden.",
+      "Der Umzugsservice ist aktuell nicht verfügbar.",
     href: "/leistungen/umzugsservice",
+    unavailable: true,
   },
 ];
 
@@ -77,6 +78,12 @@ export default function LeistungenPage() {
                   </div>
 
                   <div>
+                    {service.unavailable && (
+                      <span className="mb-3 inline-flex rounded-full bg-[#F5FBFD] px-3 py-1.5 text-xs font-black text-[#087EA4]">
+                        Bald verfügbar.
+                      </span>
+                    )}
+
                     <h2 className="text-xl font-black text-[#052B48] sm:text-2xl">
                       {service.title}
                     </h2>

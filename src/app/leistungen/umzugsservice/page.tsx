@@ -17,6 +17,8 @@ export default function UmzugsservicePage() {
     <ServiceRequestPage
       badge="Umzugsservice"
       serviceName="Umzugsservice"
+      isUnavailable
+      unavailableText="Der Umzugsservice ist aktuell nicht verfügbar."
       title="Ihr Umzug in besten Händen."
       description="Die PARLA GRUPPE unterstützt Sie bei privaten und gewerblichen Umzügen. Sicher, sorgfältig und termingerecht – von der Planung bis zum Transport."
       servicesTitle="Unsere Umzugsleistungen"
