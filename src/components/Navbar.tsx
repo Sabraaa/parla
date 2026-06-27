@@ -49,7 +49,7 @@ export default function Navbar() {
             rel="noopener noreferrer"
             className="rounded-full bg-[#087EA4] px-5 py-2.5 text-sm font-bold text-white shadow-[0_10px_25px_rgba(8,126,164,0.2)] transition hover:bg-[#066B8C]"
           >
-            Besichtigungstermin buchen
+            Kostenlosen Besichtigungstermin buchen
           </Link>
         </nav>
 
@@ -84,7 +84,7 @@ export default function Navbar() {
               onClick={() => setOpen(false)}
               className="mt-1 rounded-xl bg-[#087EA4] px-5 py-3 text-center text-white shadow-[0_10px_25px_rgba(8,126,164,0.18)]"
             >
-              Besichtigungstermin buchen
+              Kostenlosen Besichtigungstermin buchen
             </Link>
           </div>
         </nav>

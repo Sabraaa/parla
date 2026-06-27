@@ -51,7 +51,7 @@ export default function Footer() {
             <h3 className="mb-3 text-sm font-black text-[#052B48]">Kontakt</h3>
             <ul className="space-y-2.5 text-sm text-[#052B48]/70">
               <li>
-                <a href="tel:+4917657855797">0176 57855797</a>
+                <a href="tel:+491715176165">0171 5176165</a>
               </li>
               <li>
                 <a href="mailto:info@parla-gruppe.de">info@parla-gruppe.de</a>

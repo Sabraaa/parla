@@ -4,6 +4,7 @@ import { useState } from "react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import BookingCTA from "@/components/BookingCTA";
+import BookingSection from "@/components/BookingSection";
 import Link from "next/link";
 
 type ServicePageProps = {
@@ -106,26 +107,25 @@ export default function ServicePage({
           </div>
 
           <section className="mt-10 px-0">
-            <div className="mx-auto max-w-2xl">
-              <div className="mb-7 text-center">
+            <div className="grid min-w-0 gap-5 lg:grid-cols-2 lg:items-stretch lg:gap-8">
+              <div
+                className="box-border flex h-full w-full min-w-0 max-w-[calc(100vw-2rem)] flex-col rounded-[28px] border border-[#D6EEF4] bg-white p-4 shadow-[0_16px_40px_rgba(5,43,72,0.06)] sm:p-6"
+                style={{ maxWidth: "calc(100vw - 2rem)" }}
+              >
                 <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#087EA4]">
-                  Anfrageformular
+                  Nachricht senden
                 </p>
 
                 <h2 className="mt-3 text-2xl font-black sm:text-3xl">
-                  Besichtigungstermin für {title} buchen
+                  Kontakt aufnehmen
                 </h2>
 
                 <p className="mt-3 text-sm leading-6 text-[#506878]">
                   Senden Sie uns Ihre Anfrage. Wir melden uns schnellstmöglich
                   bei Ihnen zurück.
                 </p>
-              </div>
 
-              <form
-                onSubmit={handleSubmit}
-                className="rounded-3xl bg-white p-5 shadow-sm sm:p-7"
-              >
+                <form onSubmit={handleSubmit} className="mt-5">
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div>
                     <label className="mb-2 block text-sm font-semibold">
@@ -210,14 +210,18 @@ export default function ServicePage({
                 </button>
               </form>
 
-              <div className="mt-6 text-center">
+              </div>
+
+              <BookingSection />
+            </div>
+
+            <div className="mt-6 text-center">
                 <Link
                   href="/leistungen"
                   className="text-sm font-bold text-[#087EA4] hover:text-[#052B48]"
                 >
                   ← Zurück zu allen Leistungen
                 </Link>
-              </div>
             </div>
           </section>
         </div>

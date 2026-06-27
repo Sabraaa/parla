@@ -27,7 +27,7 @@ export default function BookingCTA({
       rel="noopener noreferrer"
       className={`${baseClass} ${widthClass} ${variantClass} ${className}`}
     >
-      Besichtigungstermin buchen
+      Kostenlosen Besichtigungstermin buchen
     </Link>
   );
 }

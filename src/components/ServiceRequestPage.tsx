@@ -4,6 +4,7 @@ import { useState } from "react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import BookingCTA from "@/components/BookingCTA";
+import BookingSection from "@/components/BookingSection";
 import ServiceAreas from "@/components/ServiceAreas";
 
 type Feature = {
@@ -176,7 +177,7 @@ export default function ServiceRequestPage({
               <p className="max-w-md text-sm leading-7 text-[#052B48]/65">
                 {isUnavailable
                   ? "Die Leistung bleibt zur Übersicht sichtbar, ist aktuell aber nicht buchbar."
-                  : "Wählen Sie die passende Leistung aus und buchen Sie direkt einen Besichtigungstermin."}
+                  : "Wählen Sie die passende Leistung aus oder senden Sie uns direkt eine Nachricht."}
               </p>
             </div>
 
@@ -202,51 +203,26 @@ export default function ServiceRequestPage({
             </div>
           </section>
 
-          {isUnavailable ? (
-            <section className="mt-10 rounded-[28px] border border-[#D6EEF4] bg-white p-5 text-center shadow-[0_14px_35px_rgba(5,43,72,0.05)] sm:mt-12 sm:p-8">
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-[#087EA4]">
-                Bald verfügbar
-              </p>
+          <section className="mt-10 sm:mt-12">
+            <div className="grid min-w-0 gap-5 lg:grid-cols-2 lg:items-stretch lg:gap-8">
+              <div
+                className="box-border flex h-full w-full min-w-0 max-w-[calc(100vw-2rem)] flex-col rounded-[28px] border border-[#D6EEF4] bg-white p-4 shadow-[0_16px_40px_rgba(5,43,72,0.06)] sm:p-6"
+                style={{ maxWidth: "calc(100vw - 2rem)" }}
+              >
+                <p className="text-[10px] font-black uppercase tracking-[0.2em] text-[#087EA4]">
+                  Nachricht senden
+                </p>
 
-              <h2 className="mt-3 text-2xl font-black leading-tight text-[#052B48] sm:text-3xl">
-                {unavailableText}
-              </h2>
-            </section>
-          ) : (
-            <section className="mt-10 sm:mt-12">
-              <div className="grid gap-5 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
-                <div className="rounded-[28px] border border-[#D6EEF4] bg-white p-5 shadow-[0_14px_35px_rgba(5,43,72,0.05)] sm:p-7">
-                  <p className="text-[10px] font-black uppercase tracking-[0.2em] text-[#087EA4]">
-                    Anfrage
-                  </p>
+                <h2 className="mt-2 text-2xl font-black leading-tight text-[#052B48] sm:text-3xl">
+                  Kontakt aufnehmen
+                </h2>
 
-                  <h2 className="mt-2 text-2xl font-black leading-tight text-[#052B48] sm:text-3xl">
-                    Besichtigungstermin für {serviceName} buchen
-                  </h2>
+                <p className="mt-4 text-sm leading-7 text-[#052B48]/65">
+                  Beschreiben Sie kurz Ihr Anliegen. Die PARLA GRUPPE meldet
+                  sich schnellstmöglich bei Ihnen zurück.
+                </p>
 
-                  <p className="mt-4 text-sm leading-7 text-[#052B48]/65">
-                    Beschreiben Sie kurz Ihr Anliegen. Die PARLA GRUPPE meldet
-                    sich schnellstmöglich bei Ihnen zurück.
-                  </p>
-
-                  <BookingCTA fullWidth className="mt-5" />
-
-                  <div className="mt-5 rounded-2xl border border-[#D6EEF4] bg-[#F5FBFD] p-4 text-sm leading-7 text-[#052B48]/70">
-                    <p>
-                      <strong className="text-[#052B48]">Mobil:</strong> 0176
-                      57855797
-                    </p>
-                    <p>
-                      <strong className="text-[#052B48]">E-Mail:</strong>{" "}
-                      info@parla-gruppe.de
-                    </p>
-                  </div>
-                </div>
-
-                <form
-                  onSubmit={handleSubmit}
-                  className="rounded-[28px] border border-[#D6EEF4] bg-white p-4 shadow-[0_14px_35px_rgba(5,43,72,0.06)] sm:p-6"
-                >
+                <form onSubmit={handleSubmit} className="mt-5">
                 <div className="grid gap-3.5">
                   <label>
                     <span className="mb-1.5 block text-xs font-black text-[#052B48]">
@@ -332,9 +308,12 @@ export default function ServiceRequestPage({
                   {isSubmitting ? "Wird gesendet..." : "Anfrage absenden"}
                 </button>
                 </form>
+
               </div>
-            </section>
-          )}
+
+              <BookingSection />
+            </div>
+          </section>
         </div>
       </section>
 

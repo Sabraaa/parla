@@ -4,9 +4,21 @@ import { useState } from "react";
 
 type SubmitStatus = "idle" | "success" | "error";
 
-export default function ContactForm() {
+type ContactFormProps = {
+  className?: string;
+  variant?: "card" | "plain";
+};
+
+export default function ContactForm({
+  className = "",
+  variant = "card",
+}: ContactFormProps) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<SubmitStatus>("idle");
+  const formClassName =
+    variant === "card"
+      ? `box-border w-full min-w-0 max-w-[calc(100vw-2rem)] rounded-[28px] border border-[#D6EEF4] bg-white p-4 shadow-[0_16px_40px_rgba(5,43,72,0.06)] sm:p-6 ${className}`
+      : `w-full min-w-0 ${className}`;
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -54,7 +66,8 @@ export default function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-[28px] border border-[#D6EEF4] bg-white p-4 shadow-[0_16px_40px_rgba(5,43,72,0.06)] sm:p-6"
+      className={formClassName}
+      style={variant === "card" ? { maxWidth: "calc(100vw - 2rem)" } : undefined}
     >
       <div className="grid gap-3.5 sm:grid-cols-2">
         <label>
