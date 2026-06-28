@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { BOOKING_URL } from "@/lib/booking";
+import CalPopupButton from "@/components/CalPopupButton";
 
 const links = [
   { label: "Leistungen", href: "/leistungen" },
@@ -43,14 +43,9 @@ export default function Navbar() {
             </Link>
           ))}
 
-          <Link
-            href={BOOKING_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-full bg-[#087EA4] px-5 py-2.5 text-sm font-bold text-white shadow-[0_10px_25px_rgba(8,126,164,0.2)] transition hover:bg-[#066B8C]"
-          >
+          <CalPopupButton variant="nav">
             Kostenlosen Besichtigungstermin buchen
-          </Link>
+          </CalPopupButton>
         </nav>
 
         <button
@@ -77,15 +72,13 @@ export default function Navbar() {
               </Link>
             ))}
 
-            <Link
-              href={BOOKING_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+            <CalPopupButton
+              variant="mobileNav"
               onClick={() => setOpen(false)}
-              className="mt-1 rounded-xl bg-[#087EA4] px-5 py-3 text-center text-white shadow-[0_10px_25px_rgba(8,126,164,0.18)]"
+              className="mt-1 shadow-[0_10px_25px_rgba(8,126,164,0.18)]"
             >
               Kostenlosen Besichtigungstermin buchen
-            </Link>
+            </CalPopupButton>
           </div>
         </nav>
       )}

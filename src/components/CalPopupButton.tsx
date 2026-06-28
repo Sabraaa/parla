@@ -110,10 +110,18 @@ function setupCal(setStatus: (status: "ready" | "error") => void) {
 }
 
 type CalPopupButtonProps = {
+  children?: React.ReactNode;
   className?: string;
+  onClick?: () => void;
+  variant?: "default" | "nav" | "mobileNav";
 };
 
-export default function CalPopupButton({ className = "" }: CalPopupButtonProps) {
+export default function CalPopupButton({
+  children = "Termin im Kalender auswählen",
+  className = "",
+  onClick,
+  variant = "default",
+}: CalPopupButtonProps) {
   const [status, setStatus] = useState<"loading" | "ready" | "error">(
     "loading",
   );
@@ -130,6 +138,13 @@ export default function CalPopupButton({ className = "" }: CalPopupButtonProps) 
     );
   }
 
+  const variantClassName = {
+    default:
+      "w-full rounded-full px-5 py-3.5 text-sm font-black sm:w-auto sm:px-6",
+    nav: "rounded-full px-5 py-2.5 text-sm font-bold",
+    mobileNav: "w-full rounded-full px-5 py-3 text-sm font-bold",
+  }[variant];
+
   return (
     <button
       type="button"
@@ -137,9 +152,10 @@ export default function CalPopupButton({ className = "" }: CalPopupButtonProps) 
       data-cal-link={CAL_LINK}
       data-cal-config={JSON.stringify(CAL_CONFIG)}
       aria-busy={status === "loading"}
-      className={`w-full rounded-xl bg-[#087EA4] px-5 py-3.5 text-center text-sm font-black text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C] sm:w-auto sm:rounded-full sm:px-6 ${className}`}
+      onClick={onClick}
+      className={`bg-[#087EA4] text-center text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C] ${variantClassName} ${className}`}
     >
-      Termin im Kalender auswählen
+      {children}
     </button>
   );
 }

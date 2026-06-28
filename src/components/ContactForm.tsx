@@ -113,10 +113,10 @@ export default function ContactForm({
           </span>
           <textarea
             name="Nachricht"
-            rows={4}
+            rows={3}
             placeholder="Worum geht es?"
             required
-            className="w-full resize-none rounded-xl border border-[#D6EEF4] bg-[#FAFEFF] px-3.5 py-3 text-sm text-[#052B48] outline-none placeholder:text-[#78909C] focus:border-[#087EA4] focus:ring-2 focus:ring-[#087EA4]/10"
+            className="min-h-[120px] w-full resize-none rounded-xl border border-[#D6EEF4] bg-[#FAFEFF] px-3.5 py-3 text-sm text-[#052B48] outline-none placeholder:text-[#78909C] focus:border-[#087EA4] focus:ring-2 focus:ring-[#087EA4]/10"
           />
         </label>
       </div>
@@ -136,7 +136,7 @@ export default function ContactForm({
       <button
         type="submit"
         disabled={isSubmitting}
-        className="mt-4 w-full rounded-xl bg-[#087EA4] py-3.5 text-sm font-black text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C] disabled:cursor-not-allowed disabled:opacity-70"
+        className="mt-4 w-full rounded-full bg-[#087EA4] py-3.5 text-sm font-black text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C] disabled:cursor-not-allowed disabled:opacity-70"
       >
         {isSubmitting ? "Wird gesendet..." : "Anfrage absenden"}
       </button>
