@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     absolute: "Umzugsservice Dormagen & Köln | PARLA GRUPPE",
   },
   description:
-    "Sorgfältiger Umzugsservice und Transportservice für private und gewerbliche Umzüge in Dormagen, Köln, Düsseldorf und Umgebung.",
+    "Der Umzugsservice der PARLA GRUPPE ist aktuell nicht verfügbar.",
   alternates: {
     canonical: "/leistungen/umzugsservice",
   },
@@ -20,8 +20,8 @@ export default function UmzugsservicePage() {
       isUnavailable
       unavailableText="Der Umzugsservice ist aktuell nicht verfügbar."
       title="Ihr Umzug in besten Händen."
-      description="Die PARLA GRUPPE unterstützt Sie bei privaten und gewerblichen Umzügen. Sicher, sorgfältig und termingerecht – von der Planung bis zum Transport."
-      servicesTitle="Unsere Umzugsleistungen"
+      description="Diese Leistung bleibt zur Übersicht sichtbar, ist aktuell aber nicht buchbar."
+      servicesTitle="Umzugsleistungen im Überblick"
       features={[
         {
           title: "Sicher",

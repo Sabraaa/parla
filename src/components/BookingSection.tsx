@@ -17,7 +17,7 @@ export default function BookingSection({ className = "" }: BookingSectionProps) 
         </p>
 
         <div className="mt-3 inline-flex max-w-full items-start gap-2.5">
-          <h2 className="w-fit max-w-[calc(100%-2.5rem)] break-words text-[25px] font-black leading-tight text-[#052B48] sm:text-3xl">
+          <h2 className="w-fit max-w-[17.5rem] break-words text-[25px] font-black leading-tight text-[#052B48] sm:max-w-[27rem] sm:text-3xl">
             Kostenlosen Besichtigungstermin buchen
           </h2>
           <InfoTooltip text="Wählen Sie einen freien Termin für eine kostenlose Besichtigung innerhalb von 24 Stunden." />
@@ -38,7 +38,19 @@ export default function BookingSection({ className = "" }: BookingSectionProps) 
           Ihnen ein faires und unverbindliches Angebot.
         </p>
 
-        <div className="mt-auto pt-7">
+        <ul className="mt-5 grid gap-2.5 text-sm font-semibold text-[#052B48]/75">
+          <li className="rounded-xl border border-[#D6EEF4] bg-white px-3.5 py-3">
+            Freien Termin auswählen
+          </li>
+          <li className="rounded-xl border border-[#D6EEF4] bg-white px-3.5 py-3">
+            Objekt vor Ort besprechen
+          </li>
+          <li className="rounded-xl border border-[#D6EEF4] bg-white px-3.5 py-3">
+            Unverbindliches Angebot erhalten
+          </li>
+        </ul>
+
+        <div className="mt-auto pt-6">
           <CalPopupButton className="w-full sm:w-full" />
         </div>
       </div>

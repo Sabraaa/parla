@@ -20,11 +20,6 @@ const slides = [
     image: "/slider-entruempelung.jpg",
     href: "/leistungen/entruempelung",
   },
-  {
-    title: "Umzugsservice",
-    image: "/slider-umzug.jpg",
-    href: "/leistungen/umzugsservice",
-  },
 ];
 
 export default function HeroSlider() {
@@ -56,6 +51,7 @@ export default function HeroSlider() {
           alt={activeSlide.title}
           fill
           priority
+          sizes="(min-width: 1024px) 50vw, 100vw"
           className="object-cover transition-all duration-500"
         />
 

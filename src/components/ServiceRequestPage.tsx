@@ -303,7 +303,7 @@ export default function ServiceRequestPage({
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="mt-4 flex w-full items-center justify-center rounded-xl bg-[#087EA4] px-6 py-3.5 text-sm font-black text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C] disabled:cursor-not-allowed disabled:opacity-70"
+                  className="mt-4 flex w-full items-center justify-center rounded-full bg-[#087EA4] px-6 py-3.5 text-sm font-black text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EA4] disabled:cursor-not-allowed disabled:opacity-70"
                 >
                   {isSubmitting ? "Wird gesendet..." : "Anfrage absenden"}
                 </button>

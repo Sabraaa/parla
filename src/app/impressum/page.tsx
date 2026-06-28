@@ -25,7 +25,16 @@ const items = [
   },
   {
     title: "Kontakt",
-    lines: ["Mobil: 0171 5176165", "E-Mail: info@parla-gruppe.de"],
+    lines: [
+      {
+        label: "Mobil: 0171 5176165",
+        href: "tel:+491715176165",
+      },
+      {
+        label: "E-Mail: info@parla-gruppe.de",
+        href: "mailto:info@parla-gruppe.de",
+      },
+    ],
   },
   {
     title: "Verantwortlich für den Inhalt",
@@ -61,7 +70,18 @@ export default function ImpressumPage() {
 
                   <div className="mt-3 space-y-1 text-sm leading-7 text-[#052B48]/70 sm:text-base">
                     {item.lines.map((line) => (
-                      <p key={line}>{line}</p>
+                      <p key={typeof line === "string" ? line : line.label}>
+                        {typeof line === "string" ? (
+                          line
+                        ) : (
+                          <a
+                            href={line.href}
+                            className="font-semibold text-[#052B48] underline decoration-[#D6EEF4] underline-offset-4 transition hover:text-[#087EA4]"
+                          >
+                            {line.label}
+                          </a>
+                        )}
+                      </p>
                     ))}
                   </div>
                 </section>

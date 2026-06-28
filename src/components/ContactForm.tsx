@@ -17,7 +17,7 @@ export default function ContactForm({
   const [submitStatus, setSubmitStatus] = useState<SubmitStatus>("idle");
   const formClassName =
     variant === "card"
-      ? `box-border w-full min-w-0 max-w-[calc(100vw-2rem)] rounded-[28px] border border-[#D6EEF4] bg-white p-4 shadow-[0_16px_40px_rgba(5,43,72,0.06)] sm:p-6 ${className}`
+      ? `box-border w-full min-w-0 max-w-[calc(100vw-2rem)] rounded-[24px] border border-[#D6EEF4] bg-white p-4 shadow-[0_16px_40px_rgba(5,43,72,0.06)] sm:p-6 ${className}`
       : `w-full min-w-0 ${className}`;
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -116,7 +116,7 @@ export default function ContactForm({
             rows={3}
             placeholder="Worum geht es?"
             required
-            className="min-h-[120px] w-full resize-none rounded-xl border border-[#D6EEF4] bg-[#FAFEFF] px-3.5 py-3 text-sm text-[#052B48] outline-none placeholder:text-[#78909C] focus:border-[#087EA4] focus:ring-2 focus:ring-[#087EA4]/10"
+            className="min-h-[128px] w-full resize-none rounded-xl border border-[#D6EEF4] bg-[#FAFEFF] px-3.5 py-3 text-sm text-[#052B48] outline-none placeholder:text-[#78909C] focus:border-[#087EA4] focus:ring-2 focus:ring-[#087EA4]/10"
           />
         </label>
       </div>
@@ -136,7 +136,7 @@ export default function ContactForm({
       <button
         type="submit"
         disabled={isSubmitting}
-        className="mt-4 w-full rounded-full bg-[#087EA4] py-3.5 text-sm font-black text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C] disabled:cursor-not-allowed disabled:opacity-70"
+        className="mt-4 w-full rounded-full bg-[#087EA4] py-3.5 text-sm font-black text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EA4] disabled:cursor-not-allowed disabled:opacity-70"
       >
         {isSubmitting ? "Wird gesendet..." : "Anfrage absenden"}
       </button>

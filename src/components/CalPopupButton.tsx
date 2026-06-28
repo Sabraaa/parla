@@ -113,7 +113,7 @@ type CalPopupButtonProps = {
   children?: React.ReactNode;
   className?: string;
   onClick?: () => void;
-  variant?: "default" | "nav" | "mobileNav";
+  variant?: "default" | "light" | "nav" | "mobileNav";
 };
 
 export default function CalPopupButton({
@@ -141,9 +141,15 @@ export default function CalPopupButton({
   const variantClassName = {
     default:
       "w-full rounded-full px-5 py-3.5 text-sm font-black sm:w-auto sm:px-6",
+    light:
+      "rounded-full bg-white px-5 py-3.5 text-sm font-black text-[#052B48] shadow-[0_12px_28px_rgba(255,255,255,0.16)] hover:bg-[#F5FBFD]",
     nav: "rounded-full px-5 py-2.5 text-sm font-bold",
     mobileNav: "w-full rounded-full px-5 py-3 text-sm font-bold",
   }[variant];
+  const colorClassName =
+    variant === "light"
+      ? ""
+      : "bg-[#087EA4] text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] hover:bg-[#066B8C]";
 
   return (
     <button
@@ -153,7 +159,7 @@ export default function CalPopupButton({
       data-cal-config={JSON.stringify(CAL_CONFIG)}
       aria-busy={status === "loading"}
       onClick={onClick}
-      className={`bg-[#087EA4] text-center text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C] ${variantClassName} ${className}`}
+      className={`text-center transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EA4] ${colorClassName} ${variantClassName} ${className}`}
     >
       {children}
     </button>

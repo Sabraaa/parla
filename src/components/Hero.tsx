@@ -13,13 +13,12 @@ export default function Hero() {
             </p>
 
             <h1 className="text-[30px] font-black leading-[1.1] text-[#052B48] sm:text-5xl lg:text-6xl">
-              Professioneller Service für Gebäude, Umzug und Entrümpelung
+              Professioneller Service für Gebäude und Entrümpelung
             </h1>
 
             <p className="mx-auto mt-4 max-w-md text-[15px] leading-7 text-[#052B48]/72 sm:text-lg lg:mx-0">
               Die Parla Gruppe ist Ihr zuverlässiger Partner für
-              Gebäudereinigung, Hausmeisterservice, Entrümpelung und
-              Umzugsservice.
+              Gebäudereinigung, Hausmeisterservice und Entrümpelung.
             </p>
 
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">

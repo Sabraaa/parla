@@ -23,7 +23,7 @@ export default function InfoTooltip({ text, className = "" }: InfoTooltipProps) 
         onMouseLeave={() => setOpen(false)}
         onFocus={() => setOpen(true)}
         onBlur={() => setOpen(false)}
-        className={`mt-2 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#D6EEF4] bg-[#F5FBFD] text-xs font-black text-[#087EA4] transition hover:border-[#087EA4] hover:bg-white ${className}`}
+        className={`mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#D6EEF4] bg-[#F5FBFD] text-xs font-black text-[#087EA4] transition hover:border-[#087EA4] hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EA4] ${className}`}
       >
         i
       </button>

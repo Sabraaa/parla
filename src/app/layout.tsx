@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Professionelle Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Dormagen, Köln, Düsseldorf und Umgebung.",
+    "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Dormagen, Köln, Düsseldorf und Umgebung.",
 
   alternates: {
     canonical: "/",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "PARLA GRUPPE",
     description:
-      "Professionelle Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Dormagen, Köln, Düsseldorf und Umgebung.",
+      "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Dormagen, Köln, Düsseldorf und Umgebung.",
     url: "https://parla-gruppe.de",
     siteName: "PARLA GRUPPE",
     locale: "de_DE",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "PARLA GRUPPE",
     description:
-      "Professionelle Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Dormagen, Köln, Düsseldorf und Umgebung.",
+      "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Dormagen, Köln, Düsseldorf und Umgebung.",
     images: ["/og-image.jpg"],
   },
 };
@@ -72,7 +72,7 @@ const localBusinessJsonLd = {
     "Mönchengladbach",
   ],
   description:
-    "Professionelle Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Dormagen, Köln und Umgebung.",
+    "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Dormagen, Köln und Umgebung.",
   makesOffer: [
     {
       "@type": "Offer",
@@ -93,13 +93,6 @@ const localBusinessJsonLd = {
       itemOffered: {
         "@type": "Service",
         name: "Entrümpelung",
-      },
-    },
-    {
-      "@type": "Offer",
-      itemOffered: {
-        "@type": "Service",
-        name: "Umzugsservice",
       },
     },
   ],

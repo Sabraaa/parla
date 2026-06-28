@@ -204,7 +204,7 @@ export default function ServicePage({
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="mt-5 w-full rounded-xl bg-[#087EA4] py-4 text-sm font-black text-white transition hover:bg-[#066B8C] disabled:cursor-not-allowed disabled:opacity-70"
+                  className="mt-5 w-full rounded-full bg-[#087EA4] py-3.5 text-sm font-black text-white shadow-[0_12px_28px_rgba(8,126,164,0.22)] transition hover:bg-[#066B8C] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#087EA4] disabled:cursor-not-allowed disabled:opacity-70"
                 >
                   {isSubmitting ? "Wird gesendet..." : "Anfrage absenden"}
                 </button>
