@@ -24,7 +24,7 @@ export default function Home() {
       <Hero />
       <WhyParla />
       <ServiceAreas />
-      <ContactCTA />
+     
       <Footer />
     </main>
   );
