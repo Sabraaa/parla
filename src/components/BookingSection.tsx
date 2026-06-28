@@ -1,5 +1,4 @@
 import CalPopupButton from "@/components/CalPopupButton";
-import InfoTooltip from "@/components/InfoTooltip";
 
 type BookingSectionProps = {
   className?: string;
@@ -16,12 +15,9 @@ export default function BookingSection({ className = "" }: BookingSectionProps) 
           Terminbuchung
         </p>
 
-        <div className="mt-3 inline-flex max-w-full items-start gap-2.5">
-          <h2 className="w-fit max-w-[17.5rem] break-words text-[25px] font-black leading-tight text-[#052B48] sm:max-w-[27rem] sm:text-3xl">
-            Kostenlosen Besichtigungstermin buchen
-          </h2>
-          <InfoTooltip text="Wählen Sie einen freien Termin für eine kostenlose Besichtigung innerhalb von 24 Stunden." />
-        </div>
+        <h2 className="mt-3 text-[25px] font-black leading-tight text-[#052B48] sm:text-3xl">
+          Kostenlosen Besichtigungstermin buchen
+        </h2>
       </div>
 
       <div className="mt-6 flex flex-1 flex-col rounded-2xl border border-[#D6EEF4] bg-[#F5FBFD] p-4 sm:p-5">

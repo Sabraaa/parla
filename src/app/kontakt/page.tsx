@@ -4,7 +4,6 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 import BookingSection from "@/components/BookingSection";
 import ServiceAreas from "@/components/ServiceAreas";
-import InfoTooltip from "@/components/InfoTooltip";
 
 export const metadata: Metadata = {
   title: {
@@ -33,12 +32,14 @@ export default function KontaktPage() {
                 Nachricht senden
               </p>
 
-              <div className="mt-3 inline-flex max-w-full items-start gap-2.5">
-                <h1 className="w-fit max-w-[calc(100%-2.5rem)] text-[29px] font-black leading-[1.12] tracking-tight text-[#052B48] sm:text-4xl">
-                  Kontakt aufnehmen
-                </h1>
-                <InfoTooltip text="Schreiben Sie uns eine Nachricht. Wir melden uns schnellstmöglich bei Ihnen zurück." />
-              </div>
+              <h1 className="mt-3 text-[29px] font-black leading-[1.12] tracking-tight text-[#052B48] sm:text-4xl">
+                Kontakt aufnehmen
+              </h1>
+
+              <p className="mt-3 text-sm leading-7 text-[#052B48]/65">
+                Schreiben Sie uns eine Nachricht. Wir melden uns schnellstmöglich
+                bei Ihnen zurück.
+              </p>
 
               <ContactForm variant="plain" className="mt-6" />
             </section>

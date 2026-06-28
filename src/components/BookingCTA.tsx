@@ -1,12 +1,14 @@
 import CalPopupButton from "@/components/CalPopupButton";
 
 type BookingCTAProps = {
+  children?: React.ReactNode;
   className?: string;
   fullWidth?: boolean;
   variant?: "primary" | "light";
 };
 
 export default function BookingCTA({
+  children = "Kostenlosen Besichtigungstermin buchen",
   className = "",
   fullWidth = false,
   variant = "primary",
@@ -20,7 +22,7 @@ export default function BookingCTA({
       variant={variant === "light" ? "light" : "default"}
       className={`${baseClass} ${widthClass} ${className}`}
     >
-      Kostenlosen Besichtigungstermin buchen
+      {children}
     </CalPopupButton>
   );
 }

@@ -22,7 +22,7 @@ export default function Hero() {
             </p>
 
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
-              <BookingCTA />
+              <BookingCTA>Jetzt Termin buchen</BookingCTA>
 
               <Link
                 href="/leistungen"
