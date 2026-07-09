@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import WhyParla from "@/components/WhyParla";
 import ServiceAreas from "@/components/ServiceAreas";
+import FAQSection from "@/components/FAQSection";
 import Footer from "@/components/Footer";
 import type { Metadata } from "next";
 
@@ -23,6 +24,7 @@ export default function Home() {
       <Hero />
       <WhyParla />
       <ServiceAreas />
+      <FAQSection />
       <Footer />
     </main>
   );
