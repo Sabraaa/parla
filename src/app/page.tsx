@@ -8,10 +8,10 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "PARLA GRUPPE | Gebäudeservice in Dormagen, Köln & Umgebung",
+    absolute: "PARLA GRUPPE | Gebäudeservice in Düsseldorf, Köln, Dormagen & Umgebung",
   },
   description:
-    "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Dormagen, Köln, Düsseldorf und Umgebung.",
+    "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Düsseldorf, Köln, Dormagen und Umgebung.",
   alternates: {
     canonical: "/",
   },
@@ -24,7 +24,6 @@ export default function Home() {
       <Hero />
       <WhyParla />
       <ServiceAreas />
-     
       <Footer />
     </main>
   );

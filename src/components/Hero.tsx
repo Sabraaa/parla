@@ -9,7 +9,7 @@ export default function Hero() {
         <div className="grid gap-7 lg:grid-cols-2 lg:items-center lg:gap-12">
           <div className="text-center lg:text-left">
             <p className="mx-auto mb-4 max-w-fit rounded-full border border-[#D6EEF4] bg-[#F5FBFD] px-3.5 py-2 text-[10px] font-black uppercase tracking-[0.16em] text-[#087EA4] sm:mx-0 sm:text-xs sm:tracking-[0.2em]">
-              Gebäudeservice in Dormagen, Köln & Umgebung
+              Gebäudeservice in Düsseldorf, Köln, Dormagen & Umgebung
             </p>
 
             <h1 className="text-[30px] font-black leading-[1.1] text-[#052B48] sm:text-5xl lg:text-6xl">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import FloatingWhatsAppButton from "@/components/FloatingWhatsAppButton";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Dormagen, Köln, Düsseldorf und Umgebung.",
+    "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Düsseldorf, Köln, Dormagen und Umgebung.",
 
   alternates: {
     canonical: "/",
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "PARLA GRUPPE",
     description:
-      "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Dormagen, Köln, Düsseldorf und Umgebung.",
+      "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Düsseldorf, Köln, Dormagen und Umgebung.",
     url: "https://parla-gruppe.de",
     siteName: "PARLA GRUPPE",
     locale: "de_DE",
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "PARLA GRUPPE",
     description:
-      "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Dormagen, Köln, Düsseldorf und Umgebung.",
+      "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Düsseldorf, Köln, Dormagen und Umgebung.",
     images: ["/og-image.jpg"],
   },
 };
@@ -64,15 +65,15 @@ const localBusinessJsonLd = {
     addressCountry: "DE",
   },
   areaServed: [
-    "Dormagen",
-    "Köln",
     "Düsseldorf",
-    "Leverkusen",
+    "Köln",
+    "Dormagen",
     "Neuss",
+    "Leverkusen",
     "Mönchengladbach",
   ],
   description:
-    "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Dormagen, Köln und Umgebung.",
+    "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Düsseldorf, Köln, Dormagen und Umgebung.",
   makesOffer: [
     {
       "@type": "Offer",
@@ -117,6 +118,7 @@ export default function RootLayout({
           }}
         />
         {children}
+        <FloatingWhatsAppButton />
       </body>
     </html>
   );

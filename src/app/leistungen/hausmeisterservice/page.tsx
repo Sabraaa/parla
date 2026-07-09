@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Hausmeisterservice Dormagen & Köln | PARLA GRUPPE",
+    absolute: "Hausmeisterservice Düsseldorf, Köln, Dormagen & Umgebung | PARLA GRUPPE",
   },
   description:
-    "Zuverlässiger Hausmeisterservice und Objektbetreuung für Immobilien in Dormagen, Köln, Düsseldorf und Umgebung.",
+    "Zuverlässiger Hausmeisterservice und Objektbetreuung für Immobilien in Düsseldorf, Köln, Dormagen und Umgebung.",
   alternates: {
     canonical: "/leistungen/hausmeisterservice",
   },

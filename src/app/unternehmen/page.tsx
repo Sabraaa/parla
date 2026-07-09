@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     absolute: "Über uns | PARLA GRUPPE Gebäudeservice",
   },
   description:
-    "Erfahren Sie mehr über PARLA GRUPPE, Ihren zuverlässigen Partner für professionellen Gebäudeservice in Dormagen, Köln und Umgebung.",
+    "Erfahren Sie mehr über PARLA GRUPPE, Ihren zuverlässigen Partner für professionellen Gebäudeservice in Düsseldorf, Köln, Dormagen und Umgebung.",
   alternates: {
     canonical: "/unternehmen",
   },
@@ -23,11 +23,11 @@ const values = [
 ];
 
 const areas = [
-  "Dormagen",
-  "Köln",
   "Düsseldorf",
-  "Leverkusen",
+  "Köln",
+  "Dormagen",
   "Neuss",
+  "Leverkusen",
   "Mönchengladbach",
 ];
 

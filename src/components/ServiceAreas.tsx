@@ -1,14 +1,14 @@
 const areas = [
-  "Köln",
   "Düsseldorf",
-  "Neuss",
+  "Köln",
   "Dormagen",
+  "Neuss",
   "Leverkusen",
+  "Mönchengladbach",
   "Krefeld",
   "Ratingen",
   "Meerbusch",
   "Monheim am Rhein",
-  "Mönchengladbach",
 ];
 
 type ServiceAreasProps = {

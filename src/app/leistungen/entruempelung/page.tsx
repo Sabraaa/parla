@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Entrümpelung Dormagen & Köln | PARLA GRUPPE",
+    absolute: "Entrümpelung Düsseldorf, Köln, Dormagen & Umgebung | PARLA GRUPPE",
   },
   description:
-    "Schnelle und diskrete Entrümpelung von Wohnungen, Häusern, Kellern und Gewerbeflächen in Dormagen, Köln und Umgebung.",
+    "Schnelle und diskrete Entrümpelung von Wohnungen, Häusern, Kellern und Gewerbeflächen in Düsseldorf, Köln, Dormagen und Umgebung.",
   alternates: {
     canonical: "/leistungen/entruempelung",
   },

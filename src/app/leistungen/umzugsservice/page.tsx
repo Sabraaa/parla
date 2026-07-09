@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Umzugsservice Dormagen & Köln | PARLA GRUPPE",
+    absolute: "Umzugsservice Düsseldorf, Köln, Dormagen & Umgebung | PARLA GRUPPE",
   },
   description:
     "Der Umzugsservice der PARLA GRUPPE ist aktuell nicht verfügbar.",
