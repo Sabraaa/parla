@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     absolute: "Umzugsservice Düsseldorf, Köln, Dormagen & Umgebung | PARLA GRUPPE",
   },
   description:
-    "Der Umzugsservice der PARLA GRUPPE ist aktuell nicht verfügbar.",
+    "Zuverlässiger Umzugsservice für private und gewerbliche Umzüge in Düsseldorf, Köln, Dormagen und Umgebung.",
   alternates: {
     canonical: "/leistungen/umzugsservice",
   },
@@ -17,50 +17,61 @@ export default function UmzugsservicePage() {
     <ServiceRequestPage
       badge="Umzugsservice"
       serviceName="Umzugsservice"
-      isUnavailable
-      unavailableText="Der Umzugsservice ist aktuell nicht verfügbar."
-      title="Ihr Umzug in besten Händen."
-      description="Diese Leistung bleibt zur Übersicht sichtbar, ist aktuell aber nicht buchbar."
-      servicesTitle="Umzugsleistungen im Überblick"
+      title="Umzugsservice"
+      description="PARLA GRUPPE unterstützt Sie zuverlässig bei privaten und gewerblichen Umzügen. Wir helfen bei der Planung, Organisation und Durchführung Ihres Umzugs und sorgen für einen reibungslosen Ablauf."
+      servicesTitle="Unsere Umzugsleistungen"
       features={[
         {
-          title: "Sicher",
-          description: "Sorgfältiger Umgang mit Ihrem Hab und Gut.",
+          title: "Sorgfältig geplant",
+          description:
+            "Wir stimmen den Ablauf passend zu Objekt, Umfang und Termin ab.",
         },
         {
-          title: "Erfahren",
-          description: "Erfahrenes Team für einen reibungslosen Ablauf.",
+          title: "Zuverlässig umgesetzt",
+          description:
+            "Unser Team unterstützt beim Tragen, Transport und bei vereinbarten Zusatzarbeiten.",
         },
         {
-          title: "Pünktlich",
-          description: "Termingerechte Durchführung nach Plan.",
+          title: "Individuell angeboten",
+          description:
+            "Nach der Besichtigung erhalten Sie ein passendes Angebot für Ihren Umzug.",
         },
       ]}
       services={[
         {
           title: "Privatumzüge",
-          description: "Umzüge für Singles, Familien und Senioren.",
-        },
-        {
-          title: "Gewerbliche Umzüge",
-          description: "Umzüge für Büros, Praxen und Einrichtungen.",
-        },
-        {
-          title: "Transportservice",
-          description: "Sicherer Transport Ihrer Möbel und Gegenstände.",
-        },
-        {
-          title: "Planung & Organisation",
-          description: "Individuelle Planung für einen stressfreien Umzug.",
-        },
-        {
-          title: "Tragehilfe",
-          description: "Professionelle Hilfe beim Tragen und Verladen.",
-        },
-        {
-          title: "Montage & Demontage",
           description:
-            "Auf- und Abbau von Möbeln und Einrichtungsgegenständen.",
+            "Unterstützung bei Wohnungs- und Hausumzügen für Privatkunden.",
+        },
+        {
+          title: "Firmenumzüge",
+          description:
+            "Organisation und Durchführung gewerblicher Umzüge nach Absprache.",
+        },
+        {
+          title: "Transport und Tragearbeiten",
+          description:
+            "Sicherer Transport sowie zuverlässige Tragehilfe beim Ein- und Auszug.",
+        },
+        {
+          title: "Ein- und Auspacken",
+          description:
+            "Unterstützung beim Ein- und Auspacken nach vorheriger Absprache.",
+        },
+        {
+          title: "Demontage und Montage",
+          description:
+            "Demontage und Montage einfacher Möbel nach vorheriger Absprache.",
+        },
+        {
+          title: "Entsorgung nach Absprache",
+          description:
+            "Entsorgung nicht mehr benötigter Gegenstände im Rahmen des Umzugs.",
+        },
+        {
+          title: "Besichtigung und individuelles Angebot",
+          description:
+            "Kostenlose Besichtigung und ein Angebot passend zu Aufwand und Umfang.",
         },
       ]}
     />

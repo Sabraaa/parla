@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     absolute: "Leistungen | PARLA GRUPPE Gebäudeservice",
   },
   description:
-    "Alle aktuell angebotenen Leistungen der PARLA GRUPPE: Gebäudereinigung, Hausmeisterservice und Entrümpelung in Düsseldorf, Köln, Dormagen und Umgebung.",
+    "Alle aktuell angebotenen Leistungen der PARLA GRUPPE: Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Düsseldorf, Köln, Dormagen und Umgebung.",
   alternates: {
     canonical: "/leistungen",
   },
@@ -36,9 +36,8 @@ const services = [
   {
     title: "Umzugsservice",
     description:
-      "Der Umzugsservice ist aktuell nicht verfügbar.",
+      "Zuverlässige Unterstützung bei privaten und gewerblichen Umzügen inklusive Planung, Transport und Tragearbeiten.",
     href: "/leistungen/umzugsservice",
-    unavailable: true,
   },
 ];
 
@@ -78,12 +77,6 @@ export default function LeistungenPage() {
                   </div>
 
                   <div>
-                    {service.unavailable && (
-                      <span className="mb-3 inline-flex rounded-full bg-[#F5FBFD] px-3 py-1.5 text-xs font-black text-[#087EA4]">
-                        Bald verfügbar.
-                      </span>
-                    )}
-
                     <h2 className="text-xl font-black text-[#052B48] sm:text-2xl">
                       {service.title}
                     </h2>

@@ -96,6 +96,13 @@ const localBusinessJsonLd = {
         name: "Entrümpelung",
       },
     },
+    {
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: "Umzugsservice",
+      },
+    },
   ],
   founder: {
     "@type": "Person",

@@ -25,8 +25,6 @@ type ServiceRequestPageProps = {
   features: Feature[];
   servicesTitle: string;
   services: Service[];
-  isUnavailable?: boolean;
-  unavailableText?: string;
 };
 
 export default function ServiceRequestPage({
@@ -37,8 +35,6 @@ export default function ServiceRequestPage({
   features,
   servicesTitle,
   services,
-  isUnavailable = false,
-  unavailableText = "Der Umzugsservice ist aktuell nicht verfügbar.",
 }: ServiceRequestPageProps) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<
@@ -88,28 +84,6 @@ export default function ServiceRequestPage({
     }
   }
 
-  if (isUnavailable) {
-    return (
-      <main className="min-h-screen overflow-x-hidden bg-[#F5FBFD] text-[#052B48]">
-        <Navbar />
-
-        <section className="px-4 pt-24 pb-14 sm:px-6 sm:pt-32 sm:pb-20">
-          <div className="mx-auto max-w-3xl rounded-[28px] border border-[#D6EEF4] bg-white p-5 text-center shadow-[0_14px_35px_rgba(5,43,72,0.05)] sm:p-8">
-            <p className="text-[10px] font-black uppercase tracking-[0.2em] text-[#087EA4]">
-              Bald verfügbar
-            </p>
-
-            <h1 className="mt-3 text-2xl font-black leading-tight text-[#052B48] sm:text-3xl">
-              {unavailableText}
-            </h1>
-          </div>
-        </section>
-
-        <Footer />
-      </main>
-    );
-  }
-
   return (
     <main className="min-h-screen overflow-x-hidden bg-[#F5FBFD] text-[#052B48]">
       <Navbar />
@@ -130,15 +104,9 @@ export default function ServiceRequestPage({
                 {description}
               </p>
 
-              {isUnavailable ? (
-                <p className="mt-6 w-fit rounded-full border border-[#D6EEF4] bg-[#F5FBFD] px-4 py-3 text-sm font-black text-[#087EA4]">
-                  {unavailableText}
-                </p>
-              ) : (
-                <div className="mt-6">
-                  <BookingCTA />
-                </div>
-              )}
+              <div className="mt-6">
+                <BookingCTA />
+              </div>
             </div>
 
             <div className="mt-7 grid gap-3 sm:grid-cols-3">
@@ -175,9 +143,8 @@ export default function ServiceRequestPage({
               </div>
 
               <p className="max-w-md text-sm leading-7 text-[#052B48]/65">
-                {isUnavailable
-                  ? "Die Leistung bleibt zur Übersicht sichtbar, ist aktuell aber nicht buchbar."
-                  : "Wählen Sie die passende Leistung aus oder senden Sie uns direkt eine Nachricht."}
+                Wählen Sie die passende Leistung aus oder senden Sie uns direkt
+                eine Nachricht.
               </p>
             </div>
 

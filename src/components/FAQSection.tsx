@@ -4,7 +4,7 @@ const faqItems = [
   {
     question: "Welche Dienstleistungen bietet PARLA GRUPPE an?",
     answer:
-      "PARLA GRUPPE bietet professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung für private, gewerbliche und verwaltete Objekte an.",
+      "PARLA GRUPPE bietet professionelle Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice für private, gewerbliche und verwaltete Objekte an.",
   },
   {
     question: "In welchen Städten ist PARLA GRUPPE tätig?",
