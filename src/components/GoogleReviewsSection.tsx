@@ -27,7 +27,7 @@ export default function GoogleReviewsSection() {
 
             <p className="mt-4 text-sm leading-7 text-[#052B48]/70 sm:text-base">
               Ihre Meinung hilft uns, unseren Service weiter zu verbessern.
-              Bewerten Sie PARLA GRUPPE gerne auf Google.
+              Bewerten Sie PARL GRUPPE gerne auf Google.
             </p>
           </div>
 
