@@ -5,7 +5,7 @@ export default function FloatingWhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="PARLA GRUPPE per WhatsApp kontaktieren"
-      className="fixed bottom-[calc(env(safe-area-inset-bottom)+1.25rem)] right-3 npm  z-[60] flex h-11 w-11 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_12px_30px_rgba(37,211,102,0.34)] transition hover:scale-105 hover:bg-[#1EBE5D] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#25D366] sm:right-5 sm:h-14 sm:w-14"
+      className="fixed bottom-[calc(env(safe-area-inset-bottom)+1.25rem)] right-3 z-[60] flex h-11 w-11 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_12px_30px_rgba(37,211,102,0.34)] transition hover:scale-105 hover:bg-[#1EBE5D] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#25D366] sm:right-5 sm:h-14 sm:w-14"
     >
       <svg
         aria-hidden="true"
