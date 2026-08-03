@@ -1,14 +1,21 @@
-const areas = [
-  "Düsseldorf",
-  "Köln",
-  "Dormagen",
-  "Neuss",
-  "Leverkusen",
-  "Mönchengladbach",
-  "Krefeld",
-  "Ratingen",
-  "Meerbusch",
-  "Monheim am Rhein",
+import Link from "next/link";
+
+type Area = {
+  label: string;
+  href?: string;
+};
+
+const areas: Area[] = [
+  { label: "Düsseldorf", href: "/duesseldorf" },
+  { label: "Köln", href: "/koeln" },
+  { label: "Dormagen", href: "/dormagen" },
+  { label: "Neuss" },
+  { label: "Leverkusen" },
+  { label: "Mönchengladbach" },
+  { label: "Krefeld" },
+  { label: "Ratingen" },
+  { label: "Meerbusch" },
+  { label: "Monheim am Rhein" },
 ];
 
 type ServiceAreasProps = {
@@ -35,14 +42,24 @@ export default function ServiceAreas({ className = "" }: ServiceAreasProps) {
         </div>
 
         <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-5">
-          {areas.map((area) => (
-            <div
-              key={area}
-              className="flex min-h-12 items-center justify-center rounded-2xl border border-[#D6EEF4] bg-white px-3 py-3 text-center text-xs font-black text-[#052B48] shadow-[0_10px_24px_rgba(5,43,72,0.04)] sm:text-sm"
-            >
-              {area}
-            </div>
-          ))}
+          {areas.map((area) =>
+            area.href ? (
+              <Link
+                key={area.label}
+                href={area.href}
+                className="flex min-h-12 items-center justify-center rounded-2xl border border-[#D6EEF4] bg-white px-3 py-3 text-center text-xs font-black text-[#052B48] shadow-[0_10px_24px_rgba(5,43,72,0.04)] transition hover:border-[#087EA4]/45 hover:text-[#087EA4] sm:text-sm"
+              >
+                {area.label}
+              </Link>
+            ) : (
+              <div
+                key={area.label}
+                className="flex min-h-12 items-center justify-center rounded-2xl border border-[#D6EEF4] bg-white px-3 py-3 text-center text-xs font-black text-[#052B48] shadow-[0_10px_24px_rgba(5,43,72,0.04)] sm:text-sm"
+              >
+                {area.label}
+              </div>
+            ),
+          )}
         </div>
       </div>
     </section>

@@ -4,6 +4,9 @@ const baseUrl = "https://parla-gruppe.de";
 
 const routes = [
   "",
+  "/duesseldorf",
+  "/koeln",
+  "/dormagen",
   "/leistungen",
   "/leistungen/gebaeudereinigung",
   "/leistungen/hausmeisterservice",

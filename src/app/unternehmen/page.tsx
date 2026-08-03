@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -22,13 +23,18 @@ const values = [
   "Zuverlässigkeit",
 ];
 
-const areas = [
-  "Düsseldorf",
-  "Köln",
-  "Dormagen",
-  "Neuss",
-  "Leverkusen",
-  "Mönchengladbach",
+type Area = {
+  label: string;
+  href?: string;
+};
+
+const areas: Area[] = [
+  { label: "Düsseldorf", href: "/duesseldorf" },
+  { label: "Köln", href: "/koeln" },
+  { label: "Dormagen", href: "/dormagen" },
+  { label: "Neuss" },
+  { label: "Leverkusen" },
+  { label: "Mönchengladbach" },
 ];
 
 export default function UnternehmenPage() {
@@ -93,14 +99,24 @@ export default function UnternehmenPage() {
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2.5">
-                {areas.map((area) => (
-                  <span
-                    key={area}
-                    className="rounded-full border border-[#D6EEF4] bg-[#F5FBFD] px-4 py-2 text-xs font-black text-[#087EA4]"
-                  >
-                    {area}
-                  </span>
-                ))}
+                {areas.map((area) =>
+                  area.href ? (
+                    <Link
+                      key={area.label}
+                      href={area.href}
+                      className="rounded-full border border-[#D6EEF4] bg-[#F5FBFD] px-4 py-2 text-xs font-black text-[#087EA4] transition hover:border-[#087EA4]/45 hover:text-[#052B48]"
+                    >
+                      {area.label}
+                    </Link>
+                  ) : (
+                    <span
+                      key={area.label}
+                      className="rounded-full border border-[#D6EEF4] bg-[#F5FBFD] px-4 py-2 text-xs font-black text-[#087EA4]"
+                    >
+                      {area.label}
+                    </span>
+                  ),
+                )}
               </div>
 
               <p className="mt-5 rounded-2xl border border-[#D6EEF4] bg-[#FAFEFF] p-4 text-xs leading-6 text-[#052B48]/65">
