@@ -6,6 +6,7 @@ import GoogleReviewsSection from "@/components/GoogleReviewsSection";
 import FAQSection from "@/components/FAQSection";
 import Footer from "@/components/Footer";
 import type { Metadata } from "next";
+import { createOpenGraphMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   },
   description:
     "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Düsseldorf, Köln, Dormagen und Umgebung.",
+  openGraph: createOpenGraphMetadata("/"),
   alternates: {
     canonical: "/",
   },

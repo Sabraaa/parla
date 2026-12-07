@@ -1,5 +1,6 @@
 import ServiceRequestPage from "@/components/ServiceRequestPage";
 import type { Metadata } from "next";
+import { createOpenGraphMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   },
   description:
     "Zuverlässiger Hausmeisterservice und Objektbetreuung für Immobilien in Düsseldorf, Köln, Dormagen und Umgebung.",
+  openGraph: createOpenGraphMetadata("/leistungen/hausmeisterservice"),
   alternates: {
     canonical: "/leistungen/hausmeisterservice",
   },

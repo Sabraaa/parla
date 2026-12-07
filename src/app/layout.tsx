@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import FloatingWhatsAppButton from "@/components/FloatingWhatsAppButton";
+import { createOpenGraphMetadata, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://parla-gruppe.de"),
+  metadataBase: new URL(siteUrl),
 
   title: {
     default: "PARLA GRUPPE",
@@ -24,23 +25,7 @@ export const metadata: Metadata = {
     apple: "/logo-navbar.png",
   },
 
-  openGraph: {
-    title: "PARLA GRUPPE",
-    description:
-      "Professionelle Gebäudereinigung, Hausmeisterservice und Entrümpelung in Düsseldorf, Köln, Dormagen und Umgebung.",
-    url: "https://parla-gruppe.de",
-    siteName: "PARLA GRUPPE",
-    locale: "de_DE",
-    type: "website",
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "PARLA GRUPPE",
-      },
-    ],
-  },
+  openGraph: createOpenGraphMetadata("/"),
 
   twitter: {
     card: "summary_large_image",
@@ -55,7 +40,7 @@ const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "PARLA GRUPPE",
-  url: "https://parla-gruppe.de",
+  url: siteUrl,
   telephone: "+491715176165",
   email: "info@parla-gruppe.de",
   address: {

@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { createOpenGraphMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   },
   description:
     "Erfahren Sie mehr über PARLA GRUPPE, Ihren zuverlässigen Partner für professionellen Gebäudeservice in Düsseldorf, Köln, Dormagen und Umgebung.",
+  openGraph: createOpenGraphMetadata("/unternehmen"),
   alternates: {
     canonical: "/unternehmen",
   },

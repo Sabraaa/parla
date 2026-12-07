@@ -2,6 +2,7 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { createOpenGraphMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   },
   description:
     "Alle aktuell angebotenen Leistungen der PARLA GRUPPE: Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Düsseldorf, Köln, Dormagen und Umgebung.",
+  openGraph: createOpenGraphMetadata("/leistungen"),
   alternates: {
     canonical: "/leistungen",
   },

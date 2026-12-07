@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 import BookingSection from "@/components/BookingSection";
 import ServiceAreas from "@/components/ServiceAreas";
+import { createOpenGraphMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   },
   description:
     "Kontaktieren Sie PARLA GRUPPE für ein Angebot zu Gebäudereinigung, Hausmeisterservice oder Entrümpelung.",
+  openGraph: createOpenGraphMetadata("/kontakt"),
   alternates: {
     canonical: "/kontakt",
   },

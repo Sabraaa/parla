@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import type { Metadata } from "next";
+import { createOpenGraphMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
   },
   description:
     "Impressum und rechtliche Angaben der PARLA GRUPPE Gebäudeservice.",
+  openGraph: createOpenGraphMetadata("/impressum"),
   alternates: {
     canonical: "/impressum",
   },

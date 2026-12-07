@@ -1,5 +1,6 @@
 import ServiceRequestPage from "@/components/ServiceRequestPage";
 import type { Metadata } from "next";
+import { createOpenGraphMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   },
   description:
     "Schnelle und diskrete Entrümpelung von Wohnungen, Häusern, Kellern und Gewerbeflächen in Düsseldorf, Köln, Dormagen und Umgebung.",
+  openGraph: createOpenGraphMetadata("/leistungen/entruempelung"),
   alternates: {
     canonical: "/leistungen/entruempelung",
   },

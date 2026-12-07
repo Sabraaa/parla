@@ -1,5 +1,6 @@
 import CityLandingPage from "@/components/CityLandingPage";
 import type { Metadata } from "next";
+import { createOpenGraphMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   },
   description:
     "PARLA GRUPPE bietet Gebäudereinigung, Hausmeisterservice, Entrümpelung und Umzugsservice in Düsseldorf.",
+  openGraph: createOpenGraphMetadata("/duesseldorf"),
   alternates: {
     canonical: "/duesseldorf",
   },
